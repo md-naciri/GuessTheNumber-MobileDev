@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Devinez le Nombre</string>
+    <string name="guess_instruction">Devinez un nombre entre 1 et 100</string>
+    <string name="enter_guess">Votre proposition</string>
+    <string name="submit">OK</string>
+    <string name="score_label">Score:</string>
+    <string name="attempt_display">Tentative %1$d / %2$d</string>
+    <string name="start_hint">Faites votre première proposition!</string>
+    <string name="history_title">Historique des Tentatives</string>
+    
+    <string name="too_small">Trop petit! Essayez plus grand</string>
+    <string name="too_big">Trop grand! Essayez plus petit</string>
+    <string name="congratulations">🎉 Félicitations!</string>
+    <string name="correct">Correct!</string>
+    
+    <string name="enter_number">Veuillez entrer un nombre</string>
+    <string name="number_range">Le nombre doit être entre 1 et 100</string>
+    <string name="invalid_number">Veuillez entrer un nombre valide</string>
+    
+    <string name="you_won">Vous avez gagné!</string>
+    <string name="you_lost">Jeu Terminé</string>
+    <string name="win_message">Fantastique! Vous l\'avez trouvé en %1$d tentatives!</string>
+    <string name="loss_message">Le nombre était %1$d. Bonne chance la prochaine fois!</string>
+    <string name="game_over">Jeu terminé! Le nombre était %1$d</string>
+    
+    <string name="play_again">Rejouer</string>
+    <string name="exit">Quitter</string>
+    
+    <string name="attempt_format">Tentative %1$d: %2$d → %3$s</string>
+</resources>
